@@ -1,0 +1,4 @@
+ssitema de cadastro (crud)
+
+usa:
+visual studio  e microsoft sql 2017

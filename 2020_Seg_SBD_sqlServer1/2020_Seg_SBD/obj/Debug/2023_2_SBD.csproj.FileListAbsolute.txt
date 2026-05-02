@@ -1,0 +1,33 @@
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.exe.config
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.exe
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.pdb
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.AssemblyReference.cache
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.frmCliente.resources
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.frmMenu.resources
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.Properties.Resources.resources
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.GenerateResource.cache
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.CoreCompileInputs.cache
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2020_Seg_SBD.exe
+C:\Users\AAS\Meu Drive\_N_e_w_\Uni9\2023-2\04 - Programação Visual\_Fontes_C-Sharp\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2020_Seg_SBD.pdb
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.exe.config
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.exe
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.pdb
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.AssemblyReference.cache
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.frmCliente.resources
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.frmMenu.resources
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.Properties.Resources.resources
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.GenerateResource.cache
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.CoreCompileInputs.cache
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2020_Seg_SBD.exe
+D:\faculdadeProgVisual\06112024_atv\aas30102024_CLASS\2020_Seg_SBD_sqlServer\2020_Seg_SBD\obj\Debug\2020_Seg_SBD.pdb
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.exe.config
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.exe
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\bin\Debug\2020_Seg_SBD.pdb
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.AssemblyReference.cache
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.frmCliente.resources
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.frmMenu.resources
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\obj\Debug\_2020_Seg_SBD.Properties.Resources.resources
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.GenerateResource.cache
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\obj\Debug\2023_2_SBD.csproj.CoreCompileInputs.cache
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\obj\Debug\2020_Seg_SBD.exe
+C:\Users\MICRO\Downloads\Nova pasta\2020_Seg_SBD_sqlServer1\2020_Seg_SBD\obj\Debug\2020_Seg_SBD.pdb

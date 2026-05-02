@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|c:\\users\\micro\\downloads\\nova pasta\\2020_seg_sbd_sqlserver1\\2020_seg_sbd\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|solutionrelative:2020_seg_sbd\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_seg_sbd\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|solutionrelative:2020_seg_sbd\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_seg_sbd\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|solutionrelative:2020_seg_sbd\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_seg_sbd\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|solutionrelative:2020_seg_sbd\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_seg_sbd\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|solutionrelative:2020_seg_sbd\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmCliente.cs",
+              "DocumentMoniker": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\frmCliente.cs",
+              "RelativeDocumentMoniker": "2020_Seg_SBD\\frmCliente.cs",
+              "ToolTip": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\frmCliente.cs",
+              "RelativeToolTip": "2020_Seg_SBD\\frmCliente.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAADwvzAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T01:30:03.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmCliente.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\frmCliente.cs",
+              "RelativeDocumentMoniker": "2020_Seg_SBD\\frmCliente.cs",
+              "ToolTip": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\frmCliente.cs [Design]",
+              "RelativeToolTip": "2020_Seg_SBD\\frmCliente.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T01:30:03.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cadastro.cs",
+              "DocumentMoniker": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\Cadastro.cs",
+              "RelativeDocumentMoniker": "2020_Seg_SBD\\Cadastro.cs",
+              "ToolTip": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\Cadastro.cs",
+              "RelativeToolTip": "2020_Seg_SBD\\Cadastro.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T01:30:03.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\frmMenu.cs",
+              "RelativeDocumentMoniker": "2020_Seg_SBD\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\frmMenu.cs",
+              "RelativeToolTip": "2020_Seg_SBD\\frmMenu.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAB4AAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-11-07T01:30:03.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MICRO\\Downloads\\Nova pasta\\2020_Seg_SBD_sqlServer1\\2020_Seg_SBD\\frmMenu.cs",
+              "RelativeDocumentMoniker": "2020_Seg_SBD\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\Aluno-Lab\\Downloads\\aas30102024_CLASS\\2020_Seg_SBD_sqlServer\\2020_Seg_SBD\\frmMenu.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Aluno-Lab\\Downloads\\aas30102024_CLASS\\2020_Seg_SBD_sqlServer\\2020_Seg_SBD\\frmMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-11-07T01:30:03.928Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|c:\\users\\aas\\meu drive\\_n_e_w_\\uni9\\2023-2\\04 - programa\u00E7\u00E3o visual\\_fontes_c-sharp\\2020_seg_sbd_sqlserver\\2020_seg_sbd\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|solutionrelative:2020_seg_sbd\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\2020_seg_sbd\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|solutionrelative:2020_seg_sbd\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\2020_seg_sbd\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B493062-E85D-4CAA-9501-B51D76EAECF6}|2020_Seg_SBD\\2023_2_SBD.csproj|solutionrelative:2020_seg_sbd\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cadastro.cs",
+              "DocumentMoniker": "C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\2020_Seg_SBD\\Cadastro.cs",
+              "RelativeDocumentMoniker": "2020_Seg_SBD\\Cadastro.cs",
+              "ToolTip": "C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\2020_Seg_SBD\\Cadastro.cs",
+              "RelativeToolTip": "2020_Seg_SBD\\Cadastro.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-18T19:41:29.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmCliente.cs",
+              "DocumentMoniker": "C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\2020_Seg_SBD\\frmCliente.cs",
+              "RelativeDocumentMoniker": "2020_Seg_SBD\\frmCliente.cs",
+              "ToolTip": "C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\2020_Seg_SBD\\frmCliente.cs",
+              "RelativeToolTip": "2020_Seg_SBD\\frmCliente.cs",
+              "ViewState": "AQIAAGoAAAAAAAAAAAAkwHcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2023-11-18T19:41:37.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmCliente.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\2020_Seg_SBD\\frmCliente.cs",
+              "RelativeDocumentMoniker": "2020_Seg_SBD\\frmCliente.cs",
+              "ToolTip": "C:\\Users\\AAS\\Meu Drive\\_N_e_w_\\Uni9\\2023-2\\04 - Programa\u00E7\u00E3o Visual\\_Fontes_C-Sharp\\2020_Seg_SBD_sqlServer\\2020_Seg_SBD\\frmCliente.cs [Design]",
+              "RelativeToolTip": "2020_Seg_SBD\\frmCliente.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2023-11-18T19:41:35.533Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
